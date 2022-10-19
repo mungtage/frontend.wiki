@@ -2,8 +2,8 @@
 > 상위 컴포넌트로 state값 전달하는거 말씀하시는 거죠?
 > 제가 생각했던 방법은 이 정도 있습니다.
 
-> 1. state 끌어올리기 (https://reactjs-kr.firebaseapp.com/docs/lifting-state-up.html)
-> 2. 상위 컴포넌트에서 하위 컴포넌트 props로 함수 전달하기(https://velog.io/@onezerokang/%ED%95%98%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EA%B0%80-%EC%83%81%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A1%9C-%EA%B0%92%EC%9D%84-%EC%A0%84%EB%8B%AC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
+> 1. [state 끌어올리기](https://reactjs-kr.firebaseapp.com/docs/lifting-state-up.html)
+> 2. [상위 컴포넌트에서 하위 컴포넌트 props로 함수 전달하기](https://velog.io/@onezerokang/%ED%95%98%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EA%B0%80-%EC%83%81%EC%9C%84-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EB%A1%9C-%EA%B0%92%EC%9D%84-%EC%A0%84%EB%8B%AC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 > 3. context API 사용
 > 4. recoil 사용
 
